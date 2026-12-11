@@ -1,0 +1,25 @@
+{
+  "format_version": 0,
+  "result": {
+    "query_time": 1796960981000,
+    "cgi": "statusjson.cgi",
+    "user": "nagiosadmin",
+    "query": "servicelist",
+    "query_status": "released",
+    "program_start": 1796960753000,
+    "last_data_update": 1796960973000,
+    "type_code": 0,
+    "type_text": "Success",
+    "message": ""
+  },
+  "data": {
+    "selectors": {
+    },
+    "servicelist": {
+      "bytown-web-11": {
+        "HTTP": 8,
+        "Seed file": 8
+      }
+    }
+  }
+}

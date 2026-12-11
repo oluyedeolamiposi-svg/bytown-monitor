@@ -1,0 +1,2 @@
+Q1: This is bad for production because temporary network issues could trigger false alerts which could be costly in time and money 
+Q2: The web server container (Bytown target) was stopped which caused both HTTP and Seed file checks to fail. This shows that alerts can depend on the same underlying service, so one faileure can trigger multiple alerts. Monitoring should consider these dependencies to avoid duplicate or misleading alerts.
